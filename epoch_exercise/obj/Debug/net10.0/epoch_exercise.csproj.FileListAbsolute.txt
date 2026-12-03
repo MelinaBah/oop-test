@@ -1,0 +1,15 @@
+/home/melina/projects/oop/oop-test/epoch_exercise/bin/Debug/net10.0/epoch_exercise
+/home/melina/projects/oop/oop-test/epoch_exercise/bin/Debug/net10.0/epoch_exercise.deps.json
+/home/melina/projects/oop/oop-test/epoch_exercise/bin/Debug/net10.0/epoch_exercise.runtimeconfig.json
+/home/melina/projects/oop/oop-test/epoch_exercise/bin/Debug/net10.0/epoch_exercise.dll
+/home/melina/projects/oop/oop-test/epoch_exercise/bin/Debug/net10.0/epoch_exercise.pdb
+/home/melina/projects/oop/oop-test/epoch_exercise/obj/Debug/net10.0/epoch_exercise.GeneratedMSBuildEditorConfig.editorconfig
+/home/melina/projects/oop/oop-test/epoch_exercise/obj/Debug/net10.0/epoch_exercise.AssemblyInfoInputs.cache
+/home/melina/projects/oop/oop-test/epoch_exercise/obj/Debug/net10.0/epoch_exercise.AssemblyInfo.cs
+/home/melina/projects/oop/oop-test/epoch_exercise/obj/Debug/net10.0/epoch_exercise.csproj.CoreCompileInputs.cache
+/home/melina/projects/oop/oop-test/epoch_exercise/obj/Debug/net10.0/epoch_exercise.sourcelink.json
+/home/melina/projects/oop/oop-test/epoch_exercise/obj/Debug/net10.0/epoch_exercise.dll
+/home/melina/projects/oop/oop-test/epoch_exercise/obj/Debug/net10.0/refint/epoch_exercise.dll
+/home/melina/projects/oop/oop-test/epoch_exercise/obj/Debug/net10.0/epoch_exercise.pdb
+/home/melina/projects/oop/oop-test/epoch_exercise/obj/Debug/net10.0/epoch_exercise.genruntimeconfig.cache
+/home/melina/projects/oop/oop-test/epoch_exercise/obj/Debug/net10.0/ref/epoch_exercise.dll

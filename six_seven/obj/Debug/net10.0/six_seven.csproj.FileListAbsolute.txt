@@ -1,0 +1,15 @@
+/home/melina/projects/oop/oop-test/six_seven/obj/Debug/net10.0/six_seven.GeneratedMSBuildEditorConfig.editorconfig
+/home/melina/projects/oop/oop-test/six_seven/obj/Debug/net10.0/six_seven.AssemblyInfoInputs.cache
+/home/melina/projects/oop/oop-test/six_seven/obj/Debug/net10.0/six_seven.AssemblyInfo.cs
+/home/melina/projects/oop/oop-test/six_seven/obj/Debug/net10.0/six_seven.csproj.CoreCompileInputs.cache
+/home/melina/projects/oop/oop-test/six_seven/obj/Debug/net10.0/six_seven.sourcelink.json
+/home/melina/projects/oop/oop-test/six_seven/bin/Debug/net10.0/six_seven
+/home/melina/projects/oop/oop-test/six_seven/bin/Debug/net10.0/six_seven.deps.json
+/home/melina/projects/oop/oop-test/six_seven/bin/Debug/net10.0/six_seven.runtimeconfig.json
+/home/melina/projects/oop/oop-test/six_seven/bin/Debug/net10.0/six_seven.dll
+/home/melina/projects/oop/oop-test/six_seven/bin/Debug/net10.0/six_seven.pdb
+/home/melina/projects/oop/oop-test/six_seven/obj/Debug/net10.0/six_seven.dll
+/home/melina/projects/oop/oop-test/six_seven/obj/Debug/net10.0/refint/six_seven.dll
+/home/melina/projects/oop/oop-test/six_seven/obj/Debug/net10.0/six_seven.pdb
+/home/melina/projects/oop/oop-test/six_seven/obj/Debug/net10.0/six_seven.genruntimeconfig.cache
+/home/melina/projects/oop/oop-test/six_seven/obj/Debug/net10.0/ref/six_seven.dll

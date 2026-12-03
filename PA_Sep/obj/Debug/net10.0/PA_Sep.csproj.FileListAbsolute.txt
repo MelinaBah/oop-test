@@ -1,0 +1,15 @@
+/home/melina/projects/oop/oop-test/PA_Sep/obj/Debug/net10.0/PA_Sep.GeneratedMSBuildEditorConfig.editorconfig
+/home/melina/projects/oop/oop-test/PA_Sep/obj/Debug/net10.0/PA_Sep.AssemblyInfoInputs.cache
+/home/melina/projects/oop/oop-test/PA_Sep/obj/Debug/net10.0/PA_Sep.AssemblyInfo.cs
+/home/melina/projects/oop/oop-test/PA_Sep/obj/Debug/net10.0/PA_Sep.csproj.CoreCompileInputs.cache
+/home/melina/projects/oop/oop-test/PA_Sep/obj/Debug/net10.0/PA_Sep.sourcelink.json
+/home/melina/projects/oop/oop-test/PA_Sep/bin/Debug/net10.0/PA_Sep
+/home/melina/projects/oop/oop-test/PA_Sep/bin/Debug/net10.0/PA_Sep.deps.json
+/home/melina/projects/oop/oop-test/PA_Sep/bin/Debug/net10.0/PA_Sep.runtimeconfig.json
+/home/melina/projects/oop/oop-test/PA_Sep/bin/Debug/net10.0/PA_Sep.dll
+/home/melina/projects/oop/oop-test/PA_Sep/bin/Debug/net10.0/PA_Sep.pdb
+/home/melina/projects/oop/oop-test/PA_Sep/obj/Debug/net10.0/PA_Sep.dll
+/home/melina/projects/oop/oop-test/PA_Sep/obj/Debug/net10.0/refint/PA_Sep.dll
+/home/melina/projects/oop/oop-test/PA_Sep/obj/Debug/net10.0/PA_Sep.pdb
+/home/melina/projects/oop/oop-test/PA_Sep/obj/Debug/net10.0/PA_Sep.genruntimeconfig.cache
+/home/melina/projects/oop/oop-test/PA_Sep/obj/Debug/net10.0/ref/PA_Sep.dll

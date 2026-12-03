@@ -1,0 +1,15 @@
+/home/melina/projects/oop/oop-test/nineth_sep_excercise/bin/Debug/net10.0/nineth_sep_excercise
+/home/melina/projects/oop/oop-test/nineth_sep_excercise/bin/Debug/net10.0/nineth_sep_excercise.deps.json
+/home/melina/projects/oop/oop-test/nineth_sep_excercise/bin/Debug/net10.0/nineth_sep_excercise.runtimeconfig.json
+/home/melina/projects/oop/oop-test/nineth_sep_excercise/bin/Debug/net10.0/nineth_sep_excercise.dll
+/home/melina/projects/oop/oop-test/nineth_sep_excercise/bin/Debug/net10.0/nineth_sep_excercise.pdb
+/home/melina/projects/oop/oop-test/nineth_sep_excercise/obj/Debug/net10.0/nineth_sep_excercise.GeneratedMSBuildEditorConfig.editorconfig
+/home/melina/projects/oop/oop-test/nineth_sep_excercise/obj/Debug/net10.0/nineth_sep_excercise.AssemblyInfoInputs.cache
+/home/melina/projects/oop/oop-test/nineth_sep_excercise/obj/Debug/net10.0/nineth_sep_excercise.AssemblyInfo.cs
+/home/melina/projects/oop/oop-test/nineth_sep_excercise/obj/Debug/net10.0/nineth_sep_excercise.csproj.CoreCompileInputs.cache
+/home/melina/projects/oop/oop-test/nineth_sep_excercise/obj/Debug/net10.0/nineth_sep_excercise.sourcelink.json
+/home/melina/projects/oop/oop-test/nineth_sep_excercise/obj/Debug/net10.0/nineth_sep_excercise.dll
+/home/melina/projects/oop/oop-test/nineth_sep_excercise/obj/Debug/net10.0/refint/nineth_sep_excercise.dll
+/home/melina/projects/oop/oop-test/nineth_sep_excercise/obj/Debug/net10.0/nineth_sep_excercise.pdb
+/home/melina/projects/oop/oop-test/nineth_sep_excercise/obj/Debug/net10.0/nineth_sep_excercise.genruntimeconfig.cache
+/home/melina/projects/oop/oop-test/nineth_sep_excercise/obj/Debug/net10.0/ref/nineth_sep_excercise.dll

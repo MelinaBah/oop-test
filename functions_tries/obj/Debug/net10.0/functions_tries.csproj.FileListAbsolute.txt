@@ -1,0 +1,15 @@
+/home/melina/projects/oop/oop-test/functions_tries/bin/Debug/net10.0/functions_tries
+/home/melina/projects/oop/oop-test/functions_tries/bin/Debug/net10.0/functions_tries.deps.json
+/home/melina/projects/oop/oop-test/functions_tries/bin/Debug/net10.0/functions_tries.runtimeconfig.json
+/home/melina/projects/oop/oop-test/functions_tries/bin/Debug/net10.0/functions_tries.dll
+/home/melina/projects/oop/oop-test/functions_tries/bin/Debug/net10.0/functions_tries.pdb
+/home/melina/projects/oop/oop-test/functions_tries/obj/Debug/net10.0/functions_tries.GeneratedMSBuildEditorConfig.editorconfig
+/home/melina/projects/oop/oop-test/functions_tries/obj/Debug/net10.0/functions_tries.AssemblyInfoInputs.cache
+/home/melina/projects/oop/oop-test/functions_tries/obj/Debug/net10.0/functions_tries.AssemblyInfo.cs
+/home/melina/projects/oop/oop-test/functions_tries/obj/Debug/net10.0/functions_tries.csproj.CoreCompileInputs.cache
+/home/melina/projects/oop/oop-test/functions_tries/obj/Debug/net10.0/functions_tries.sourcelink.json
+/home/melina/projects/oop/oop-test/functions_tries/obj/Debug/net10.0/functions_tries.dll
+/home/melina/projects/oop/oop-test/functions_tries/obj/Debug/net10.0/refint/functions_tries.dll
+/home/melina/projects/oop/oop-test/functions_tries/obj/Debug/net10.0/functions_tries.pdb
+/home/melina/projects/oop/oop-test/functions_tries/obj/Debug/net10.0/functions_tries.genruntimeconfig.cache
+/home/melina/projects/oop/oop-test/functions_tries/obj/Debug/net10.0/ref/functions_tries.dll

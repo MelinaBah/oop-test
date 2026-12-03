@@ -1,0 +1,15 @@
+/home/melina/projects/oop/oop-test/objects_classes/obj/Debug/net10.0/objects_classes.GeneratedMSBuildEditorConfig.editorconfig
+/home/melina/projects/oop/oop-test/objects_classes/obj/Debug/net10.0/objects_classes.AssemblyInfoInputs.cache
+/home/melina/projects/oop/oop-test/objects_classes/obj/Debug/net10.0/objects_classes.AssemblyInfo.cs
+/home/melina/projects/oop/oop-test/objects_classes/obj/Debug/net10.0/objects_classes.csproj.CoreCompileInputs.cache
+/home/melina/projects/oop/oop-test/objects_classes/obj/Debug/net10.0/objects_classes.sourcelink.json
+/home/melina/projects/oop/oop-test/objects_classes/bin/Debug/net10.0/objects_classes
+/home/melina/projects/oop/oop-test/objects_classes/bin/Debug/net10.0/objects_classes.deps.json
+/home/melina/projects/oop/oop-test/objects_classes/bin/Debug/net10.0/objects_classes.runtimeconfig.json
+/home/melina/projects/oop/oop-test/objects_classes/bin/Debug/net10.0/objects_classes.dll
+/home/melina/projects/oop/oop-test/objects_classes/bin/Debug/net10.0/objects_classes.pdb
+/home/melina/projects/oop/oop-test/objects_classes/obj/Debug/net10.0/objects_classes.dll
+/home/melina/projects/oop/oop-test/objects_classes/obj/Debug/net10.0/refint/objects_classes.dll
+/home/melina/projects/oop/oop-test/objects_classes/obj/Debug/net10.0/objects_classes.pdb
+/home/melina/projects/oop/oop-test/objects_classes/obj/Debug/net10.0/objects_classes.genruntimeconfig.cache
+/home/melina/projects/oop/oop-test/objects_classes/obj/Debug/net10.0/ref/objects_classes.dll

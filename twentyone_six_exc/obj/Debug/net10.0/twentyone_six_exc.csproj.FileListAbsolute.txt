@@ -1,0 +1,15 @@
+\\wsl.localhost\Ubuntu\home\melina\projects\oop\oop-test\twentyone_six_exc\bin\Debug\net10.0\twentyone_six_exc.exe
+\\wsl.localhost\Ubuntu\home\melina\projects\oop\oop-test\twentyone_six_exc\bin\Debug\net10.0\twentyone_six_exc.deps.json
+\\wsl.localhost\Ubuntu\home\melina\projects\oop\oop-test\twentyone_six_exc\bin\Debug\net10.0\twentyone_six_exc.runtimeconfig.json
+\\wsl.localhost\Ubuntu\home\melina\projects\oop\oop-test\twentyone_six_exc\bin\Debug\net10.0\twentyone_six_exc.dll
+\\wsl.localhost\Ubuntu\home\melina\projects\oop\oop-test\twentyone_six_exc\bin\Debug\net10.0\twentyone_six_exc.pdb
+\\wsl.localhost\Ubuntu\home\melina\projects\oop\oop-test\twentyone_six_exc\obj\Debug\net10.0\twentyone_six_exc.GeneratedMSBuildEditorConfig.editorconfig
+\\wsl.localhost\Ubuntu\home\melina\projects\oop\oop-test\twentyone_six_exc\obj\Debug\net10.0\twentyone_six_exc.AssemblyInfoInputs.cache
+\\wsl.localhost\Ubuntu\home\melina\projects\oop\oop-test\twentyone_six_exc\obj\Debug\net10.0\twentyone_six_exc.AssemblyInfo.cs
+\\wsl.localhost\Ubuntu\home\melina\projects\oop\oop-test\twentyone_six_exc\obj\Debug\net10.0\twentyone_six_exc.csproj.CoreCompileInputs.cache
+\\wsl.localhost\Ubuntu\home\melina\projects\oop\oop-test\twentyone_six_exc\obj\Debug\net10.0\twentyone_six_exc.sourcelink.json
+\\wsl.localhost\Ubuntu\home\melina\projects\oop\oop-test\twentyone_six_exc\obj\Debug\net10.0\twentyone_six_exc.dll
+\\wsl.localhost\Ubuntu\home\melina\projects\oop\oop-test\twentyone_six_exc\obj\Debug\net10.0\refint\twentyone_six_exc.dll
+\\wsl.localhost\Ubuntu\home\melina\projects\oop\oop-test\twentyone_six_exc\obj\Debug\net10.0\twentyone_six_exc.pdb
+\\wsl.localhost\Ubuntu\home\melina\projects\oop\oop-test\twentyone_six_exc\obj\Debug\net10.0\twentyone_six_exc.genruntimeconfig.cache
+\\wsl.localhost\Ubuntu\home\melina\projects\oop\oop-test\twentyone_six_exc\obj\Debug\net10.0\ref\twentyone_six_exc.dll
